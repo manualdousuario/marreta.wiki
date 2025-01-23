@@ -1,15 +1,14 @@
-API REST para integração com outros sistemas:
+**Endpoint:** `GET https://marreta.pcdomanual.com/api/https://exemplo.com`
 
-Endpoint:
-`GET https://marreta.pcdomanual.com/api/https://exemplo.com`
-Resposta de sucesso:
+**Resposta de sucesso / Success response:**
 ```
 {
     "status": 200,
     "url": "https://marreta.pcdomanual.com/p/https://exemplo.com"
 }
 ```
-Resposta de erro:
+
+**Resposta de erro / Error response:**
 ```
 {
     "status": 400,
