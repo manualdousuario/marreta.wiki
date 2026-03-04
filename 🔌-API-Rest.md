@@ -1,10 +1,10 @@
-**Endpoint:** `GET https://marreta.pcdomanual.com/api/https://exemplo.com`
+**Endpoint:** `GET https://marreta.link/api/https://exemplo.com`
 
 **Resposta de sucesso / Success response:**
 ```
 {
     "status": 200,
-    "url": "https://marreta.pcdomanual.com/p/https://exemplo.com"
+    "url": "https://marreta.link/p/exemplo.com"
 }
 ```
 
